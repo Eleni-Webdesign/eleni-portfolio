@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 02</title>
+
+    <!-- MAIN PORTFOLIO STYLE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PROJECT 2 STYLE -->
+    <link rel="stylesheet" href="project02.css">
+</head>
+
+<script>
+const grid = document.querySelector('.grid');
+
+for (let row = 9; row >= 0; row--) {
+  const base = row * 10;
+  let nums = Array.from({ length: 10 }, (_, i) => base + i + 1);
+  const rowsFromBottom = 9 - row;
+
+  if (rowsFromBottom % 2 === 1) nums.reverse();
+
+  for (const n of nums) {
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.dataset.number = n;
+    cell.innerHTML = `<span>${n}</span>`;
+    grid.appendChild(cell);
+  }
+}
+</script>
+
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Eleni Stasi</h1>
+    <p class="role">UX/UI Designer</p>
+
+    <p class="desc">
+    A classic board game where players roll dice to race to the finish, climbing ladders to advance and sliding down snakes to fall behind.
+    </p>
+
+    <div class="buttons">
+        <a href="projects.html" class="hero-btn">Back to Projects</a>
+        <a href="download/Resume .pdf" download class="secondary">
+            Download Resume
+        </a>
+    </div>
+</section>
+
+<!-- GAME SECTION -->
+<section class="game-project">
+
+  <!-- CONTROLS BAR -->
+  <div class="navbar">
+    <button onclick="window.location.reload()">Restart</button>
+
+    <!-- Player 1 -->
+    <div class="dropdown">
+      <button id="characterBtn">Player 1 ⬇</button>
+      <div id="characterMenu" class="dropdown-content">
+        <button><img src="Project2/characters/BowFrog.png" width="50"></button>
+        <button><img src="Project2/characters/CrownFrog.png" width="50"></button>
+        <button><img src="Project2/characters/Frog.png" width="50"></button>
+        <button><img src="Project2/characters/TopHatFrog.png" width="50"></button>
+      </div>
+    </div>
+
+    <!-- Player 2 -->
+    <div class="dropdown">
+      <button id="characterBtn2">Player 2 ⬇</button>
+      <div id="characterMenu2" class="dropdown-content">
+        <button><img src="Project2/bees/Bee.png" width="50"></button>
+        <button><img src="Project2/bees/Beebow.png" width="50"></button>
+        <button><img src="Project2/bees/Beecrown.png" width="50"></button>
+        <button><img src="Project2/bees/Beehat.png" width="50"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOARD -->
+<div class="game-layout">
+
+  <!-- LEFT: BOARD -->
+  <div class="board-wrapper">
+    <div class="grid"></div>
+
+    <!-- snakes -->
+    <img src="Project2/snakes/snake1.png" class="snake snake1">
+    <img src="Project2/snakes/snake2.png" class="snake snake2">
+    <img src="Project2/snakes/snake3.png" class="snake snake3">
+    <img src="Project2/snakes/snake4.png" class="snake snake4">
+
+    <!-- ladders -->
+    <img src="Project2/ladders/ladder1.png" class="ladder ladder1">
+    <img src="Project2/ladders/ladder2.png" class="ladder ladder2">
+    <img src="Project2/ladders/ladder3.png" class="ladder ladder3">
+    <img src="Project2/ladders/ladder4.png" class="ladder ladder4">
+  </div>
+
+  <!-- RIGHT: CONTROLS -->
+  <div class="game-controls">
+
+    <audio id="bgMusic" src="Project2/music.mp3" loop></audio>
+
+    <button id="musicToggle" class="music-btn">Play Music</button>
+
+    <div class="volume-control">
+      <label>Volume</label>
+      <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.35">
+    </div>
+
+    <div class="dice-box">
+      <div id="diceFace" class="dice">🎲</div>
+      <button id="rollDice">Roll Dice</button>
+    </div>
+
+  </div>
+
+</div>
+
+</section>
+
+<!-- PROJECT 2 JS -->
+<script src="project02.js"></script>
+
+</body>
+</html>

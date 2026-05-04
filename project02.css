@@ -1,0 +1,307 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #333;
+}
+
+/* BOARD WRAPPER */
+.board-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px;
+
+
+  padding: 20px;
+  gap: 40px;
+}
+
+/* GRID */
+.grid {
+  position: relative;
+  width: 600px;
+  height: 600px;
+
+  display: grid;
+  grid-template-columns: repeat(10, 60px);
+  grid-template-rows: repeat(10, 60px);
+
+  border: 2px solid #000;
+}
+
+/* CELLS */
+.cell {
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: pink;
+  border: 1px solid #000;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  position: relative;
+}
+
+/* CHECKERBOARD */
+.cell:nth-child(20n+0),
+.cell:nth-child(20n+3),
+.cell:nth-child(20n+5),
+.cell:nth-child(20n+7),
+.cell:nth-child(20n+9),
+.cell:nth-child(20n+12),
+.cell:nth-child(20n+14),
+.cell:nth-child(20n+16),
+.cell:nth-child(20n+18),
+.cell:nth-child(20n+20), 
+.cell:nth-child(20n-9) {
+  background-color: #999;
+}
+
+/* PLAYER TOKEN */
+.character {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  z-index: 5;
+}
+
+/* SNAKES + LADDERS */
+.snake, .ladder {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* (keep your positioning exactly as is) */
+.ladder1 { top: -490px; left: 1px; width: 700px; height: 1000px; transform: rotate(335deg); }
+.ladder2 { top: 70px; left: -80px; width: 360px; height: 700px; transform: rotate(290deg); }
+.ladder3 { top: 210px; left: 500px; width: 360px; height: 400px; transform: rotate(335deg); }
+.ladder4 { top: 110px; left: -80px; width: 360px; height: 580px; transform: rotate(340deg); }
+
+.snake1 { top: -170px; left: 150px; width: 360px; height: 380px; transform: rotate(335deg); }
+.snake2 { top: 50px; left: -15px; width: 560px; height: 540px; transform: rotate(-5deg); }
+.snake3 { top: 280px; left: -190px; width: 460px; height: 290px; transform: rotate(90deg); }
+.snake4 { top: 340px; left: -200px; width: 460px; height: 120px; transform: rotate(295deg); }
+
+/* DICE */
+.dice-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+
+  padding: 20px;
+  border-radius: 10px;
+
+  gap: 15px;
+}
+
+.dice {
+  font-size: 80px;
+}
+
+.dice-box button {
+  font-size: 20px;
+  padding: 12px 25px;
+
+  background: #444;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dice-box button:hover {
+  background: #222;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+#characterBtn,
+#characterBtn2 {
+  padding: 10px 15px;
+  font-size: 16px;
+
+  background: #444;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  padding: 5px;
+  z-index: 10;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.dropdown-content button {
+  display: block;
+  width: 100%;
+  padding: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown-content button:hover {
+  background: #f1f1f1;
+}
+
+/* MUSIC */
+.music-btn {
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.music-btn:hover {
+  background: #2e7031;
+}
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#musicVolume {
+  width: 120px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .board-wrapper {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .grid {
+    width: 100%;
+    height: auto;
+  }
+
+  .cell {
+    height: 50px;
+    font-size: 14px;
+  }
+
+  .dice {
+    font-size: 60px;
+  }
+}
+
+/* MAIN GAME AREA */
+.game-project {
+  background: #cde7b0; /* green background */
+  padding: 40px;
+}
+
+/* LAYOUT (THIS IS THE KEY) */
+.game-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px; /* space between board and controls */
+}
+
+/* LEFT SIDE */
+.board-wrapper {
+  position: relative;
+}
+
+/* RIGHT SIDE */
+.game-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* DICE BOX STYLE (like your screenshot) */
+.dice-box {
+  background: #989a9b;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.dice {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.dice-box button {
+  font-size: 18px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* MUSIC */
+.music-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* VOLUME */
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.game-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 120px; /* more space like your screenshot */
+}
+
+.board-wrapper {
+  position: relative;
+}
+
+.game-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}

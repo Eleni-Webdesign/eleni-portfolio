@@ -1,0 +1,556 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 300; /* Light */
+    background: #e6e6e6;
+    color: #333;
+    
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: left;
+  gap: 80px;
+  padding: 15px 40px;
+  font-size: 20px;
+
+  background: white;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+}
+
+
+
+/* HERO */
+.hero {
+    padding: 40px;
+  
+       padding: 60px 80px;
+
+    background: #F1EFF6;
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+     font-size: 52px;
+    letter-spacing: -0.5px;
+    
+}
+
+.role {
+    font-size: 24px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.desc {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 30px;
+}
+
+.primary {
+    background: #7c6cf2;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+
+     box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.15);
+}
+
+.secondary {
+    background: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.12);
+}
+
+.secondary:hover{
+  background: #b1c59c;
+
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 16px;
+
+  background: #8884CA;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.15);
+}
+
+.hero-btn:hover {
+  background: #40396c;
+
+}
+
+/* PROJECTS */
+.projects {
+    padding: 70px 50px;
+    min-height: 300px;
+    background: linear-gradient(to bottom, white 0%, #F1EFF6 100%);
+    flex: 1;
+}
+
+.projects h2 {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.project {
+  display: none;
+}
+
+.project.active {
+  display: block;
+}
+
+
+
+/* PROJECT LAYOUT */
+.project-item {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+
+.project-card {
+    width: 300px;
+    height: 340px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    background: #ccc;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.project-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+}
+
+
+.project-number {
+    font-size: 30px;
+    font-weight: 300;
+    color: #ccc;
+    margin-bottom: 8px;
+}
+
+
+.project-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+
+.project-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+}
+
+/* OVERLAY */
+.overlay {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+
+    background: rgba(124,108,242,0.9);
+    color: white;
+
+    padding: 10px 16px;  
+    font-size: 14px;     
+    border-radius: 12px;
+      cursor: pointer;
+    font-weight: 500;
+}
+
+/* ABOUT PAGE */
+.about {
+    padding: 120px 80px 60px; /* space for fixed navbar */
+    background: #F1EFF6;
+    min-height: 100vh;
+}
+
+.about-container {
+    max-width: 800px;
+}
+
+.about h1 {
+    font-size: 52px;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+.about .role {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #333;
+}
+
+/* BUTTONS */
+.about-buttons {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 16px;
+    background: #8884CA;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 8px 8px 0px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 16px;
+    background: white;
+    color: #333;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 8px 8px 0px rgba(0,0,0,0.12);
+}
+
+
+body {
+  background: #efeff2; /* same soft grey */
+}
+
+
+/* CONTACT PAGE */
+.contact {
+    padding: 120px 80px 60px; /* pushes below navbar */
+    background: #F1EFF6;
+    min-height: 100vh;
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+
+}
+
+.contact p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+.contact-email {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.primary:hover {
+    background: #5a4bd1;
+}
+
+.contact h3 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    margin: 40px 0 20px;
+    letter-spacing: -0.5px;
+}
+
+.contact .buttons{
+
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    
+}
+
+.contact .buttons + .buttons {
+    gap: 35px;   
+    
+}
+
+.contact a.resume-btn {
+    background: #7c6cf2 ;
+    color: white ;
+}
+
+.contact a.resume-btn:hover {
+    background: #5a4bd1 ;
+}
+
+/* GAME SECTION */
+.game-project {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    margin-top: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-ui {
+  position: relative;
+}
+
+/* BACKGROUND */
+.game-bg img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* CHARACTER BACK PANEL */
+.characterbackground {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-140%, -50%);
+    z-index: 2;
+}
+
+.characterbackground img {
+    height: 600px;
+}
+
+
+.character {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) translateX(-370px);
+    z-index: 3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.character img {
+    height: 500px;
+}
+
+/* BIG UI PANEL (WOOD BOARD) */
+.ui-panel {
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+}
+
+
+.ui-panel img {
+    width: 360px;
+}
+
+/* CONTROLS ON TOP OF PANEL */
+.customisation-ui {
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+
+    width: 360px; /* SAME as panel */
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* EACH ROW */
+.control {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.control-box {
+    width: 48%;
+    height: 55px;
+    background: #55504a;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.control-box img {
+    width: 100%;
+    height: 100%;
+}
+
+/* TEXT ON BUTTON */
+
+.control-box span {
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+/* RIGHT SIDE (value + arrow) */
+.value-box button {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-size: 22px;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value-box span {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 16px;  /* 👈 increase this */
+    color: white;
+}
+
+.value-box button:hover {
+    transform: translateY(-50%) scale(1.2);
+    color: #000000;
+}
+
+/* ARROW */
+.value-box button {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value-box button img {
+    width: 14px;
+    height: auto;
+}
+
+.layer {
+  position: absolute;
+  height: 500px;
+}
+
+/* LAYER ORDER */
+#skin-img { z-index: 1; }
+#legs-img { z-index: 2; }
+#arms-img { z-index: 3; }
+#shoes-img { z-index: 4;}
+
+/* HAIR ON TOP */
+#hair-img { z-index: 5; }
+
+/* WEAPON ABOVE ALL */
+#weapon-img { z-index: 6; }
+
+/* FOOTER */
+footer {
+ margin-top: auto; 
+    padding: 20px 40px;
+    font-size: 18px;
+    color: #666;
+
+    background: rgb(214, 214, 214);
+    width: 100%;
+    text-align: right;
+   
+}

@@ -1,0 +1,187 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+
+  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 01</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Eleni Stasi</h1>
+    <p class="role">UX/UI Designer</p>
+
+    <p class="desc">
+    Create your perfect character and bring them to life. From hairstyles to outfits, every choice shapes how you show up in the game.
+</p>
+
+
+
+    <div class="buttons">
+        <a href="projects.html" class="hero-btn">View Project</a>
+      <a href="download/Resume .pdf" download class="secondary">
+    Download Resume
+</a>
+    </div>
+</section>
+
+<!-- GAME PROJECT -->
+<section class="game-project">
+
+    <!-- BACKGROUND -->
+    <div class="game-bg">
+        <img src="image/backgrounds/Background.png" alt="Background">
+    </div>
+
+    <!-- UI OVERLAY -->
+    <div class="game-ui">
+
+        <!-- CHARACTER BACKGROUND -->
+        <div class="characterbackground">
+            <img src="image/backgrounds/personbackground.png" alt="">
+        </div>
+
+        <!-- CHARACTER -->
+       <div class="character">
+
+  <img id="skin-img" src="image/male/skin/light.png" class="layer">
+  <img id="hair-img" src="image/male/hair/Mid_Brown_Hair.png" class="layer">
+  <img id="arms-img" src="image/male/arm/mediumcreamarm.png" class="layer">
+  <img id="legs-img" src="image/male/pant/Mid_Blue_Pant.png" class="layer">
+  <img id="shoes-img" src="image/male/shoes/Long_Shoes.png" class="layer">
+<img id="weapon-img" src="image/male/wepon/sword.png" class="layer">
+
+</div>
+
+        <!-- BIG PANEL (your drawn UI board) -->
+        <div class="ui-panel">
+            <img src="image/backgrounds/one play background.png" alt="">
+        </div>
+
+        <!-- CONTROLS -->
+        <div class="customisation-ui">
+
+              <!-- SEX -->
+    <div class="control">
+        <div class="control-box">
+          
+            <span id="sex-label">Sex</span>
+        </div>
+
+        <div class="control-box value-box">
+         
+            <span id="sex-value">Male</span>
+
+      <button onclick="changeOption('sex', 1)">➤</button>
+        </div>
+    </div>
+
+    <!-- SKIN -->
+    <div class="control">
+        <div class="control-box">
+         
+            <span id="skin-label">Skin</span>
+        </div>
+
+        <div class="control-box value-box">
+        
+            <span id="skin-value">Light</span>
+
+           <button onclick="changeOption('skin', 1)">➤</button>
+        </div>
+    </div>
+
+    <!-- HAIR -->
+    <div class="control">
+        <div class="control-box">
+          
+          <span id="hair-label">Hair</span>
+        </div>
+
+        <div class="control-box value-box">
+         
+            <span id="hair-value">Medium</span>
+
+           <button onclick="changeOption('hair', 1)">➤</button>
+        </div>
+    </div>
+
+    <!-- ARMS -->
+    <div class="control">
+        <div class="control-box">
+    
+           <span id="arms-label">Arms</span>
+        </div>
+
+        <div class="control-box value-box">
+     
+            <span id="arms-value">Medium</span>
+<button onclick="changeOption('arms', 1)">➤</button>
+        </div>
+    </div>
+
+    <!-- LEGS -->
+    <div class="control">
+        <div class="control-box">
+     
+            <span id="legs-label">Legs</span>
+        </div>
+
+        <div class="control-box value-box">
+       
+            <span id="legs-value">Medium</span>
+
+            <button onclick="changeOption('legs', 1)">➤</button>
+        </div>
+    </div>
+
+    <!-- SHOES -->
+    <div class="control">
+        <div class="control-box">
+         
+          <span id="shoes-label">Shoes</span>
+        </div>
+
+        <div class="control-box value-box">
+          
+            <span id="shoes-value">Long</span>
+
+           <button onclick="changeOption('shoes', 1)">➤</button>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+
+
+<!-- LINK JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
